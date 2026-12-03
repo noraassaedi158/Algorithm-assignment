@@ -15,11 +15,11 @@ public static void main(String args[]){
 	//runFiveTimesMerge(hunThouseandR, "Merge, Random, 100000");
 	//runFiveTimesMerge(fiveHunThouseandR, "Merge, Random, 500000");
 	
-	runFiveTimesHeap(fiveThouseandR, "heap, Random, 5000");
-	runFiveTimesHeap (tenThouseandR, "heap, Random, 10000");
-	runFiveTimesHeap(fiftyThouseandR, "heap, Random, 50000");
-	runFiveTimesHeap(hunThouseandR, "heap, Random, 100000");
-	runFiveTimesHeap(fiveHunThouseandR, "heap, Random, 500000");
+	//runFiveTimesHeap(fiveThouseandR, "heap, Random, 5000");
+	//runFiveTimesHeap (tenThouseandR, "heap, Random, 10000");
+	//runFiveTimesHeap(fiftyThouseandR, "heap, Random, 50000");
+	//runFiveTimesHeap(hunThouseandR, "heap, Random, 100000");
+	//runFiveTimesHeap(fiveHunThouseandR, "heap, Random, 500000");
 	
 	//runFiveTimesGnome(fiveThouseandR, "gnome, Random, 5000");
 	//runFiveTimesGnome(tenThouseandR, "gnome, Random, 10000");
